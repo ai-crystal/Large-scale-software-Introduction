@@ -4,7 +4,7 @@
 
 本册讲用 C++ 从二十行代码到一个插件系统。
 
-共 12 章 · 142 页
+共 12 章 · 128 页
 
 [从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Large-scale-software-Introduction/output/v1-basics.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
