@@ -6,7 +6,7 @@
 
 共 11 章 · 145 页
 
-[从第 1 章开始](chapters/ch01.md)　·　<a href="../../output/v3-engineering.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
+[从第 1 章开始](chapters/ch01.md)　·　<a href="https://ai-crystal.github.io/Large-scale-software-Introduction/output/v3-engineering.pdf" target="_blank" rel="noopener" data-router-ignore>下载本册 PDF</a>
 
 ## 目录
 
